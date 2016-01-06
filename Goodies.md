@@ -12,7 +12,7 @@ A whole bunch of goodies including JNIPort (call Java code from Smalltalk), ZIP 
 ### [Christopher J. Demers Smalltalk Goodies](http://www.cjd77.com/smalltalk/)
 Various goodies including a PresenterGenerator and ReStore Class Definition Generator.
 
-### Chronos
+### [Chronos](http://www.chronos-st.org/)
 The Chronos Date/Time Library
 
 ### [David Jones Goodies](http://www.night.dircon.co.uk/)
