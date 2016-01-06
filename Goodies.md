@@ -18,9 +18,6 @@ The Chronos Date/Time Library
 ### [David Jones Goodies](http://www.night.dircon.co.uk/)
 Prototype implementation of Xanadu/Udanax-Gold, SourceDocumenter, Svengali
 
-### DHB Numerical Analysis
-Smalltalk numerical analysis codes based on Didier Besset's 'Object-Oriented Implementation of Numerical Methods: An Introduction with Java & Smalltalk', 2000, Morgan Kaufmann Publishers.
-
 ### [Books](http://www.object.arts.dial.pipex.com/Lib/Downloads/3.0/DirectXGamingKit.EXE)
 DirectX for Dolphin 3.0 (Unlockcode: 5998235)
 
