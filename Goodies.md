@@ -1,4 +1,3 @@
-## Goodies
 This was copied from http://87.106.75.206:8080/WikiDoc/WikiPage.
  
 ### [Bob Jarvis' Burning River Goodies](http://www.nls.net/mp/jarvis/Bob/DolphinGoodies.htm)
