@@ -1,3 +1,3 @@
 Welcome to the Dolphin wiki!
 
-[[Goodies]]
+[[Goodies]] contains information initially drawn from Dolphin Map
