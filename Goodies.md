@@ -93,7 +93,7 @@ Dolphin XmlRpc Client: Just a straight port of the VisualWorks XML-RPC Client.
 ### [SmaCC](http://www.refactory.com/Software/SmaCC/)
 SmaCC (Smalltalk Compiler-Compiler) is a freely available parser generator for Smalltalk. It is a replacement for the T-Gen parser generator.
 
-### [Smallapack: a Smalltalk interface to LAPACK/BLAS](http://ncellier.ifrance.com/Smallapack/)
+### [Smallapack: a Smalltalk interface to LAPACK/BLAS](https://github.com/nicolas-cellier-aka-nice/smallapack)
 Smallapack is the Smalltalk interface to LAPACK, the famous linearalgebra library (Matrix).
 
 ### [Smalltalking - Dolphin Goodies Repository](http://www.smalltalking.net/goodies/Dolphin/)
