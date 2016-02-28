@@ -1,5 +1,8 @@
 This was copied from http://87.106.75.206:8080/WikiDoc/WikiPage.
  
+### [Arbitrary Precision Float](https://github.com/nicolas-cellier-aka-nice/arbitrary-precision-float)
+A new floating point number class with limited precision and arbitrary number of bits.
+
 ### [Bob Jarvis' Burning River Goodies](http://www.nls.net/mp/jarvis/Bob/DolphinGoodies.htm)
 A big collection of very useful goodies (i.e. ExternalProcess, RCS Source Control Integration, Regular Expressions, Rio, Telnet, TGen and many more)
 
